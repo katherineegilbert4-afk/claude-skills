@@ -1,0 +1,5 @@
+name: exec_meeting_prep
+title: Executive meeting prep brief
+description: When Katherine names an upcoming executive meeting, build a one-page prep brief and email it to her Gmail the night before (or immediately if sooner).
+category: Work and knowledge
+include_in_prompt: true
