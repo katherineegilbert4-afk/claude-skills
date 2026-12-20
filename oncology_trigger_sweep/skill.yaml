@@ -1,0 +1,5 @@
+name: oncology_trigger_sweep
+title: Oncology trigger sweep for named accounts
+description: Sweep news, Becker's newsletters, and Becker's podcasts for outreach triggers at Katherine's 144 INF named accounts and deliver a verified morning recap by email.
+category: Work and knowledge
+include_in_prompt: true
