@@ -1,0 +1,5 @@
+name: beckers_mentions_watch
+title: Becker's mentions watch
+description: Scan Becker's newsletters in Katherine's Gmail and all three Becker's podcasts for mentions of her 144 named accounts and report them in her morning recap.
+category: Work and knowledge
+include_in_prompt: true
