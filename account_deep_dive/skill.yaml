@@ -1,0 +1,5 @@
+name: account_deep_dive
+title: Health system account deep dive
+description: Build a verified oncology/infusion deep dive on one of Katherine's named health systems, from scratch, trimmed to what matters for outreach.
+category: Work and knowledge
+include_in_prompt: true
